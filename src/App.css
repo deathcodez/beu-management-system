@@ -1,0 +1,62 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  color: #333;
+  background-color: transparent;
+}
+
+.nav-link:hover {
+  background-color: #eee;
+}
+
+.nav-link--primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.nav-link--primary:hover {
+  background-color: #1d4ed8;
+}
+
+.main {
+  flex: 1;
+  padding: 20px 24px 32px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.footer {
+  padding: 12px 24px 16px;
+  border-top: 1px solid #ddd;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+

@@ -1,0 +1,85 @@
+.internship-card {
+  background-color: #ffffff;
+  border-radius: 4px;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+
+.internship-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.company-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e5e5e5;
+}
+
+.internship-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #2563eb;
+}
+
+.delete-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #999;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  line-height: 1;
+}
+
+.delete-button:hover {
+  color: #dc2626;
+}
+
+.internship-details {
+  margin-bottom: 12px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.internship-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.info-item {
+  display: flex;
+  gap: 8px;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.info-value {
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .internship-info {
+    grid-template-columns: 1fr;
+  }
+}
+
